@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
   <title id="title">Arijit Roy</title>
-  <desc id="desc">Full-stack development, applied AI, and IoT. Original circuit illustration connecting web, AI, and sensor nodes.</desc>
+  <desc id="desc">Full-stack development, applied AI. </desc>
   <defs>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#292d2e" stroke-width="0.7"/>
